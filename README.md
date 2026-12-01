@@ -1,4 +1,4 @@
-# PEC3 — Manovich Reloaded: Hibridación digital
+# PEC3 — Manovich: Hibridación digital
 
 **Autor:** Fernando Guzmán Santana
 **Asignatura:** Cultura Digital  
