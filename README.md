@@ -28,6 +28,8 @@ Sin embargo, la inteligencia artificial no debe interpretarse como un creador au
 
 Unsupervised representa así una evolución del medio artístico hacia una creación basada en procesos. El museo ya no se limita a mostrar un archivo cultural, sino que permite que ese archivo se transforme en una experiencia visual que nunca permanece completamente igual. La hibridación no se produce solamente entre imágenes, sino entre archivo, software, generación algorítmica y experiencia audiovisual, dando lugar a una nueva forma de interpretar y producir cultura digital.
 
+![Unsupervised, Refik Anadol](images/unsupervised.jpg)
+*Imagen: Refik Anadol Studio. Fuente: https://refikanadol.com/works/unsupervised
 ---
 
 ## 2. teamLab Borderless — teamLab
@@ -46,6 +48,11 @@ El visitante también ocupa una posición diferente. Ya no contempla únicamente
 
 teamLab Borderless permite entender la hibridación como una transformación del propio espacio expositivo. El museo se convierte en un sistema digital en el que las obras no son unidades aisladas, sino elementos conectados de una experiencia cambiante. La arquitectura, el movimiento, la luz y las imágenes dejan de funcionar como medios separados y participan en la creación de un entorno artístico híbrido, donde el software organiza tanto la representación como las relaciones que se establecen entre ellas.
 
+![teamLab Borderless, A Waterfall Possessing a Rock for People](images/teamlab-waterfall.jpg)
+*Imagen: teamLab. Fuente: https://www.teamlab.art/e
+
+![teamLab Borderless, Infinite Crystal World](images/teamlab-crystal.jpg)
+*Imagen: teamLab. Fuente: https://www.teamlab.art/e
 ---
 
 ## 3. Reflexión final
